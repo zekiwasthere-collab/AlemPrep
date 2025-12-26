@@ -1,0 +1,7 @@
+{
+  "name": "AlemPrep",
+  "description": "AI-powered study & exam preparation app featuring adaptive study plans and multilingual support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
